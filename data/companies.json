@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "source": "https://gocmeden.hellobasalt.dev/veri/",
  "licence": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/deed.tr). Atıf: Göçmeden, gocmeden.hellobasalt.dev",
  "companies": {
   "Supabase": {
    "name": "Supabase",
-   "open": 27,
+   "open": 26,
    "eu": 1,
    "roles": {
-    "DevOps / SRE / Cloud": 7,
-    "Yazılım (genel)": 6,
+    "DevOps / SRE / Cloud": 6,
     "Backend": 2,
+    "Yazılım (genel)": 6,
     "Mühendislik yönetimi": 4,
     "Veri": 1,
     "Ürün": 5,
@@ -22,12 +22,6 @@
      "id": "supabase-cloud-platform-engineer-07a274",
      "url": "https://gocmeden.hellobasalt.dev/is/supabase-cloud-platform-engineer-07a274/",
      "title": "Cloud Platform Engineer",
-     "eligibility": "acik"
-    },
-    {
-     "id": "supabase-container-engineer-e49271",
-     "url": "https://gocmeden.hellobasalt.dev/is/supabase-container-engineer-e49271/",
-     "title": "Container Engineer",
      "eligibility": "acik"
     },
     {
@@ -73,8 +67,8 @@
      "eligibility": "acik"
     },
     {
-     "id": "supabase-finops-engineer-7b6893",
-     "url": "https://gocmeden.hellobasalt.dev/is/supabase-finops-engineer-7b6893/",
+     "id": "supabase-finops-engineer-c76d85",
+     "url": "https://gocmeden.hellobasalt.dev/is/supabase-finops-engineer-c76d85/",
      "title": "FinOps Engineer",
      "eligibility": "acik"
     },
@@ -91,12 +85,6 @@
      "eligibility": "acik"
     },
     {
-     "id": "supabase-orioledb-deployment-engineer-06ceea",
-     "url": "https://gocmeden.hellobasalt.dev/is/supabase-orioledb-deployment-engineer-06ceea/",
-     "title": "OrioleDB Deployment Engineer",
-     "eligibility": "acik"
-    },
-    {
      "id": "supabase-platform-engineer-compute-5d532a",
      "url": "https://gocmeden.hellobasalt.dev/is/supabase-platform-engineer-compute-5d532a/",
      "title": "Platform Engineer - Compute",
@@ -107,6 +95,12 @@
      "url": "https://gocmeden.hellobasalt.dev/is/supabase-platform-engineer-database-ef6f45/",
      "title": "Platform Engineer - Database",
      "eligibility": "eu"
+    },
+    {
+     "id": "supabase-platform-engineer-edge-networking-532851",
+     "url": "https://gocmeden.hellobasalt.dev/is/supabase-platform-engineer-edge-networking-532851/",
+     "title": "Platform Engineer, Edge & Networking",
+     "eligibility": "acik"
     },
     {
      "id": "supabase-product-manager-administration-governance-4c20b2",
@@ -188,24 +182,123 @@
     }
    ],
    "first_seen": "2026-10-16",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   "Proxify": {
    "name": "Proxify",
-   "open": 0,
+   "open": 15,
    "eu": 0,
-   "roles": {},
-   "jobs": [],
+   "roles": {
+    "Backend": 1,
+    "DevOps / SRE / Cloud": 7,
+    "AI / ML": 2,
+    "Full-stack": 1,
+    "Yazılım (genel)": 2,
+    "Güvenlik": 1,
+    "QA / Test": 1
+   },
+   "jobs": [
+    {
+     "id": "proxify-senior-backend-developer-python-91dfb9",
+     "url": "https://gocmeden.hellobasalt.dev/is/proxify-senior-backend-developer-python-91dfb9/",
+     "title": "Senior Backend Developer (Python)",
+     "eligibility": "acik"
+    },
+    {
+     "id": "proxify-senior-cybersecurity-engineer-e1c92e",
+     "url": "https://gocmeden.hellobasalt.dev/is/proxify-senior-cybersecurity-engineer-e1c92e/",
+     "title": "Senior Cybersecurity Engineer",
+     "eligibility": "acik"
+    },
+    {
+     "id": "proxify-senior-data-engineer-pyspark-cloud-data-platforms-76087d",
+     "url": "https://gocmeden.hellobasalt.dev/is/proxify-senior-data-engineer-pyspark-cloud-data-platforms-76087d/",
+     "title": "Senior Data Engineer (PySpark & Cloud Data Platforms)",
+     "eligibility": "acik"
+    },
+    {
+     "id": "proxify-senior-data-scientist-analytics-dbt-35a8ca",
+     "url": "https://gocmeden.hellobasalt.dev/is/proxify-senior-data-scientist-analytics-dbt-35a8ca/",
+     "title": "Senior Data Scientist (Analytics & dbt)",
+     "eligibility": "acik"
+    },
+    {
+     "id": "proxify-senior-devops-engineer-azure-82045b",
+     "url": "https://gocmeden.hellobasalt.dev/is/proxify-senior-devops-engineer-azure-82045b/",
+     "title": "Senior DevOps Engineer (Azure)",
+     "eligibility": "acik"
+    },
+    {
+     "id": "proxify-senior-devops-engineer-gcp-6f46da",
+     "url": "https://gocmeden.hellobasalt.dev/is/proxify-senior-devops-engineer-gcp-6f46da/",
+     "title": "Senior DevOps Engineer (GCP)",
+     "eligibility": "acik"
+    },
+    {
+     "id": "proxify-senior-devsecops-engineer-cloud-application-security-56ca28",
+     "url": "https://gocmeden.hellobasalt.dev/is/proxify-senior-devsecops-engineer-cloud-application-security-56ca28/",
+     "title": "Senior DevSecOps Engineer (Cloud & Application Security)",
+     "eligibility": "acik"
+    },
+    {
+     "id": "proxify-senior-fullstack-developer-react-js-node-js-3b41fc",
+     "url": "https://gocmeden.hellobasalt.dev/is/proxify-senior-fullstack-developer-react-js-node-js-3b41fc/",
+     "title": "Senior Fullstack Developer (React.js / Node.js)",
+     "eligibility": "acik"
+    },
+    {
+     "id": "proxify-senior-microsoft-dynamics-365-developer-b650f8",
+     "url": "https://gocmeden.hellobasalt.dev/is/proxify-senior-microsoft-dynamics-365-developer-b650f8/",
+     "title": "Senior Microsoft Dynamics 365 Developer",
+     "eligibility": "acik"
+    },
+    {
+     "id": "proxify-senior-ml-engineer-python-080d4d",
+     "url": "https://gocmeden.hellobasalt.dev/is/proxify-senior-ml-engineer-python-080d4d/",
+     "title": "Senior ML Engineer (Python)",
+     "eligibility": "acik"
+    },
+    {
+     "id": "proxify-senior-ms-power-bi-developer-ff0a5f",
+     "url": "https://gocmeden.hellobasalt.dev/is/proxify-senior-ms-power-bi-developer-ff0a5f/",
+     "title": "Senior MS Power BI Developer",
+     "eligibility": "acik"
+    },
+    {
+     "id": "proxify-senior-qa-automation-engineer-faf92c",
+     "url": "https://gocmeden.hellobasalt.dev/is/proxify-senior-qa-automation-engineer-faf92c/",
+     "title": "Senior QA Automation Engineer",
+     "eligibility": "acik"
+    },
+    {
+     "id": "proxify-senior-salesforce-developer-b587d5",
+     "url": "https://gocmeden.hellobasalt.dev/is/proxify-senior-salesforce-developer-b587d5/",
+     "title": "Senior Salesforce Developer",
+     "eligibility": "acik"
+    },
+    {
+     "id": "proxify-senior-sap-s-4hana-developer-fc9b09",
+     "url": "https://gocmeden.hellobasalt.dev/is/proxify-senior-sap-s-4hana-developer-fc9b09/",
+     "title": "Senior SAP S/4HANA Developer",
+     "eligibility": "acik"
+    },
+    {
+     "id": "proxify-senior-secops-engineer-dab754",
+     "url": "https://gocmeden.hellobasalt.dev/is/proxify-senior-secops-engineer-dab754/",
+     "title": "Senior SecOps Engineer",
+     "eligibility": "acik"
+    }
+   ],
    "first_seen": "2026-10-16",
-   "last_seen": "2026-12-09"
+   "last_seen": "2026-12-11"
   },
   "Canonical": {
    "name": "Canonical",
    "open": 30,
    "eu": 0,
    "roles": {
-    "Yazılım (genel)": 9,
-    "Backend": 2,
+    "Yazılım (genel)": 10,
+    "Backend": 1,
     "Mühendislik yönetimi": 4,
     "DevOps / SRE / Cloud": 9,
     "Güvenlik": 4,
@@ -282,6 +375,12 @@
      "id": "canonical-embedded-desktop-linux-systems-engineer-ca0dd5",
      "url": "https://gocmeden.hellobasalt.dev/is/canonical-embedded-desktop-linux-systems-engineer-ca0dd5/",
      "title": "Embedded & Desktop Linux Systems Engineer - Optimisation",
+     "eligibility": "acik"
+    },
+    {
+     "id": "canonical-embedded-linux-field-engineer-for-devices-iot-6b5913",
+     "url": "https://gocmeden.hellobasalt.dev/is/canonical-embedded-linux-field-engineer-for-devices-iot-6b5913/",
+     "title": "Embedded Linux Field Engineer for Devices/IoT",
      "eligibility": "acik"
     },
     {
@@ -363,12 +462,6 @@
      "eligibility": "acik"
     },
     {
-     "id": "canonical-staff-software-engineer-for-identity-management-go-266d67",
-     "url": "https://gocmeden.hellobasalt.dev/is/canonical-staff-software-engineer-for-identity-management-go-266d67/",
-     "title": "Staff Software Engineer for Identity Management (Go/Golang)",
-     "eligibility": "acik"
-    },
-    {
      "id": "canonical-telco-cloud-field-engineer-7cde2c",
      "url": "https://gocmeden.hellobasalt.dev/is/canonical-telco-cloud-field-engineer-7cde2c/",
      "title": "Telco Cloud Field Engineer",
@@ -394,7 +487,7 @@
     }
    ],
    "first_seen": "2026-10-16",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   "Metabase": {
    "name": "Metabase",
@@ -473,7 +566,7 @@
     }
    ],
    "first_seen": "2026-10-16",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   "Railway": {
    "name": "Railway",
@@ -529,19 +622,19 @@
     }
    ],
    "first_seen": "2026-10-16",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   "Sporty Group": {
    "name": "Sporty Group",
    "open": 9,
-   "eu": 3,
+   "eu": 2,
    "roles": {
     "AI / ML": 2,
     "Backend": 2,
     "Güvenlik": 3,
     "Full-stack": 2,
     "QA / Test": 1,
-    "DevOps / SRE / Cloud": 2
+    "DevOps / SRE / Cloud": 1
    },
    "jobs": [
     {
@@ -599,12 +692,6 @@
      "eligibility": "acik"
     },
     {
-     "id": "sporty-group-site-reliability-engineer-b0ccf1",
-     "url": "https://gocmeden.hellobasalt.dev/is/sporty-group-site-reliability-engineer-b0ccf1/",
-     "title": "Site Reliability Engineer",
-     "eligibility": "eu"
-    },
-    {
      "id": "sporty-group-weekend-backend-engineer-0036a8",
      "url": "https://gocmeden.hellobasalt.dev/is/sporty-group-weekend-backend-engineer-0036a8/",
      "title": "Weekend Backend Engineer",
@@ -618,30 +705,16 @@
     }
    ],
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   "Lemon.io": {
    "name": "Lemon.io",
    "open": 0,
-   "eu": 3,
+   "eu": 1,
    "roles": {
-    "Full-stack": 1,
-    "Veri": 1,
     "Tasarım": 1
    },
    "jobs": [
-    {
-     "id": "lemon-io-senior-net-full-stack-developer-e11920",
-     "url": "https://gocmeden.hellobasalt.dev/is/lemon-io-senior-net-full-stack-developer-e11920/",
-     "title": "Senior .NET Full-stack Developer",
-     "eligibility": "eu"
-    },
-    {
-     "id": "lemon-io-senior-data-engineer-55871b",
-     "url": "https://gocmeden.hellobasalt.dev/is/lemon-io-senior-data-engineer-55871b/",
-     "title": "Senior Data Engineer",
-     "eligibility": "eu"
-    },
     {
      "id": "lemon-io-senior-ui-ux-designer-e057f5",
      "url": "https://gocmeden.hellobasalt.dev/is/lemon-io-senior-ui-ux-designer-e057f5/",
@@ -650,15 +723,14 @@
     }
    ],
    "first_seen": "2026-10-16",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   "DuckDuckGo": {
    "name": "DuckDuckGo",
-   "open": 2,
+   "open": 1,
    "eu": 0,
    "roles": {
-    "Tasarım": 1,
-    "Güvenlik": 1
+    "Tasarım": 1
    },
    "jobs": [
     {
@@ -666,37 +738,31 @@
      "url": "https://gocmeden.hellobasalt.dev/is/duckduckgo-senior-product-designer-design-systems-43a9e3/",
      "title": "Senior Product Designer, Design Systems",
      "eligibility": "acik"
-    },
-    {
-     "id": "duckduckgo-senior-web-security-engineer-browser-platform-d3286d",
-     "url": "https://gocmeden.hellobasalt.dev/is/duckduckgo-senior-web-security-engineer-browser-platform-d3286d/",
-     "title": "Senior Web Security Engineer, Browser Platform",
-     "eligibility": "acik"
     }
    ],
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   "micro1": {
    "name": "micro1",
    "open": 3,
    "eu": 0,
    "roles": {
-    "DevOps / SRE / Cloud": 1,
     "AI / ML": 1,
+    "Yazılım (genel)": 1,
     "Tasarım": 1
    },
    "jobs": [
     {
-     "id": "micro1-it-operations-engineer-e70207",
-     "url": "https://gocmeden.hellobasalt.dev/is/micro1-it-operations-engineer-e70207/",
-     "title": "IT Operations Engineer",
-     "eligibility": "acik"
-    },
-    {
      "id": "micro1-junior-machine-learning-engineer-fe3564",
      "url": "https://gocmeden.hellobasalt.dev/is/micro1-junior-machine-learning-engineer-fe3564/",
      "title": "Junior Machine Learning Engineer",
+     "eligibility": "acik"
+    },
+    {
+     "id": "micro1-media-programmer-audio-video-graphics-3d-5f8892",
+     "url": "https://gocmeden.hellobasalt.dev/is/micro1-media-programmer-audio-video-graphics-3d-5f8892/",
+     "title": "Media Programmer (Audio, Video, Graphics & 3D)",
      "eligibility": "acik"
     },
     {
@@ -707,7 +773,7 @@
     }
    ],
    "first_seen": "2026-10-16",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   "UNICEF": {
    "name": "UNICEF",
@@ -725,7 +791,7 @@
     }
    ],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   "Birleşmiş Milletler · Economic and Social Commission for Western Asia": {
    "name": "Birleşmiş Milletler · Economic and Social Commission for Western Asia",
@@ -806,23 +872,14 @@
     }
    ],
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   "lemon.io": {
    "name": "lemon.io",
-   "open": 1,
+   "open": 0,
    "eu": 0,
-   "roles": {
-    "Full-stack": 1
-   },
-   "jobs": [
-    {
-     "id": "lemon-io-senior-react-full-stack-developer-b1d0ff",
-     "url": "https://gocmeden.hellobasalt.dev/is/lemon-io-senior-react-full-stack-developer-b1d0ff/",
-     "title": "Senior React Full-stack Developer",
-     "eligibility": "acik"
-    }
-   ],
+   "roles": {},
+   "jobs": [],
    "first_seen": "2026-10-16",
    "last_seen": "2026-12-10"
   },
@@ -874,7 +931,7 @@
     }
    ],
    "first_seen": "2026-10-16",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   "Linear": {
    "name": "Linear",
@@ -899,7 +956,7 @@
     }
    ],
    "first_seen": "2026-10-16",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   "Oyster HR": {
    "name": "Oyster HR",
@@ -933,7 +990,7 @@
     }
    ],
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   "ALBERT": {
    "name": "ALBERT",
@@ -960,7 +1017,7 @@
     }
    ],
    "first_seen": "2026-10-16",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   "BarkleyOKRP": {
    "name": "BarkleyOKRP",
@@ -996,7 +1053,7 @@
     }
    ],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   "Bjak ": {
    "name": "Bjak ",
@@ -1039,7 +1096,7 @@
     }
    ],
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   "Customer.io": {
    "name": "Customer.io",
@@ -1093,7 +1150,7 @@
     }
    ],
    "first_seen": "2026-10-16",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   "Flexibits": {
    "name": "Flexibits",
@@ -1259,12 +1316,12 @@
   },
   "RevenueCat": {
    "name": "RevenueCat",
-   "open": 5,
+   "open": 4,
    "eu": 0,
    "roles": {
     "Güvenlik": 1,
     "AI / ML": 1,
-    "Ürün": 2,
+    "Ürün": 1,
     "DevOps / SRE / Cloud": 1
    },
    "jobs": [
@@ -1287,12 +1344,6 @@
      "eligibility": "acik"
     },
     {
-     "id": "revenuecat-senior-product-manager-user-acquisition-c534e5",
-     "url": "https://gocmeden.hellobasalt.dev/is/revenuecat-senior-product-manager-user-acquisition-c534e5/",
-     "title": "Senior Product Manager, User Acquisition",
-     "eligibility": "acik"
-    },
-    {
      "id": "revenuecat-site-reliability-engineer-swe-396819",
      "url": "https://gocmeden.hellobasalt.dev/is/revenuecat-site-reliability-engineer-swe-396819/",
      "title": "Site Reliability Engineer - SWE",
@@ -1300,7 +1351,7 @@
     }
    ],
    "first_seen": "2026-10-16",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   "Search Atlas": {
    "name": "Search Atlas",
@@ -1449,7 +1500,7 @@
     }
    ],
    "first_seen": "2026-10-16",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   "Consensys": {
    "name": "Consensys",
@@ -1480,7 +1531,7 @@
     }
    ],
    "first_seen": "2026-10-16",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   "Bloomreach": {
    "name": "Bloomreach",
@@ -1532,7 +1583,7 @@
     }
    ],
    "first_seen": "2026-10-16",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   "All Gravy": {
    "name": "All Gravy",
@@ -1568,7 +1619,7 @@
     }
    ],
    "first_seen": "2026-10-16",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   "Buoyant": {
    "name": "Buoyant",
@@ -1658,7 +1709,7 @@
     }
    ],
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   "Modash.io": {
    "name": "Modash.io",
@@ -1919,7 +1970,7 @@
     }
    ],
    "first_seen": "2026-10-22",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   "Vertical Compute": {
    "name": "Vertical Compute",
@@ -2175,7 +2226,7 @@
     }
    ],
    "first_seen": "2026-10-24",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   "Mercury Business Services": {
    "name": "Mercury Business Services",
@@ -2218,7 +2269,7 @@
     }
    ],
    "first_seen": "2026-10-24",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   "B2spin": {
    "name": "B2spin",
@@ -2328,7 +2379,7 @@
     }
    ],
    "first_seen": "2026-10-25",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   "Impact Brands": {
    "name": "Impact Brands",
@@ -2362,7 +2413,7 @@
     }
    ],
    "first_seen": "2026-10-24",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   "Jito": {
    "name": "Jito",
@@ -2515,7 +2566,7 @@
     }
    ],
    "first_seen": "2026-10-24",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   "Ashby": {
    "name": "Ashby",
@@ -2587,7 +2638,7 @@
     }
    ],
    "first_seen": "2026-10-25",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   "XION": {
    "name": "XION",
@@ -2879,18 +2930,12 @@
   },
   "Commencis (Commencis Teknoloji A.Ş.)": {
    "name": "Commencis (Commencis Teknoloji A.Ş.)",
-   "open": 2,
+   "open": 1,
    "eu": 0,
    "roles": {
-    "Mobil": 2
+    "Mobil": 1
    },
    "jobs": [
-    {
-     "id": "commencis-commencis-teknoloji-senior-android-engineer-6c43a8",
-     "url": "https://gocmeden.hellobasalt.dev/is/commencis-commencis-teknoloji-senior-android-engineer-6c43a8/",
-     "title": "Senior Android Engineer",
-     "eligibility": "acik"
-    },
     {
      "id": "commencis-commencis-teknoloji-senior-ios-engineer-a611c3",
      "url": "https://gocmeden.hellobasalt.dev/is/commencis-commencis-teknoloji-senior-ios-engineer-a611c3/",
@@ -2899,7 +2944,7 @@
     }
    ],
    "first_seen": "2026-10-16",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   "Fueled": {
    "name": "Fueled",
@@ -3043,7 +3088,7 @@
     }
    ],
    "first_seen": "2026-11-02",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   "Splash Tech": {
    "name": "Splash Tech",
@@ -3086,7 +3131,7 @@
     }
    ],
    "first_seen": "2026-11-02",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   "OnTheGoSystems": {
    "name": "OnTheGoSystems",
@@ -3167,7 +3212,7 @@
     }
    ],
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   "ControlPlane": {
    "name": "ControlPlane",
@@ -3264,7 +3309,7 @@
     }
    ],
    "first_seen": "2026-11-05",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   "Claims": {
    "name": "Claims",
@@ -3408,7 +3453,7 @@
     }
    ],
    "first_seen": "2026-11-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   "Docker": {
    "name": "Docker",
@@ -3471,7 +3516,7 @@
     }
    ],
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   "Bybit": {
    "name": "Bybit",
@@ -3493,12 +3538,21 @@
   },
   "Notabene": {
    "name": "Notabene",
-   "open": 0,
+   "open": 1,
    "eu": 0,
-   "roles": {},
-   "jobs": [],
+   "roles": {
+    "Backend": 1
+   },
+   "jobs": [
+    {
+     "id": "notabene-staff-backend-software-engineer-362a0d",
+     "url": "https://gocmeden.hellobasalt.dev/is/notabene-staff-backend-software-engineer-362a0d/",
+     "title": "Staff Backend Software Engineer",
+     "eligibility": "acik"
+    }
+   ],
    "first_seen": "2026-11-09",
-   "last_seen": "2026-11-16"
+   "last_seen": "2026-12-11"
   },
   "Pencil": {
    "name": "Pencil",
@@ -3557,11 +3611,38 @@
   "Cantina Labs": {
    "name": "Cantina Labs",
    "open": 0,
-   "eu": 0,
-   "roles": {},
-   "jobs": [],
+   "eu": 4,
+   "roles": {
+    "AI / ML": 4
+   },
+   "jobs": [
+    {
+     "id": "cantina-labs-machine-learning-engineer-core-evaluations-4be0e1",
+     "url": "https://gocmeden.hellobasalt.dev/is/cantina-labs-machine-learning-engineer-core-evaluations-4be0e1/",
+     "title": "Machine Learning Engineer, Core Evaluations",
+     "eligibility": "eu"
+    },
+    {
+     "id": "cantina-labs-machine-learning-engineer-ops-89fa2e",
+     "url": "https://gocmeden.hellobasalt.dev/is/cantina-labs-machine-learning-engineer-ops-89fa2e/",
+     "title": "Machine Learning Engineer, Ops",
+     "eligibility": "eu"
+    },
+    {
+     "id": "cantina-labs-machine-learning-engineer-tts-cac003",
+     "url": "https://gocmeden.hellobasalt.dev/is/cantina-labs-machine-learning-engineer-tts-cac003/",
+     "title": "Machine Learning Engineer, TTS",
+     "eligibility": "eu"
+    },
+    {
+     "id": "cantina-labs-machine-learning-engineer-voice-conversion-3f9f4c",
+     "url": "https://gocmeden.hellobasalt.dev/is/cantina-labs-machine-learning-engineer-voice-conversion-3f9f4c/",
+     "title": "Machine Learning Engineer, Voice Conversion",
+     "eligibility": "eu"
+    }
+   ],
    "first_seen": "2026-11-10",
-   "last_seen": "2026-11-11"
+   "last_seen": "2026-12-11"
   },
   "Reedsy": {
    "name": "Reedsy",
@@ -3744,7 +3825,7 @@
     }
    ],
    "first_seen": "2026-11-14",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   "Elm AI": {
    "name": "Elm AI",
@@ -3841,7 +3922,7 @@
     }
    ],
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   "futureproof": {
    "name": "futureproof",
@@ -3922,7 +4003,7 @@
     }
    ],
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   "Acronis": {
    "name": "Acronis",
@@ -4102,7 +4183,7 @@
     }
    ],
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   "finbyte GmbH": {
    "name": "finbyte GmbH",
@@ -4120,7 +4201,7 @@
     }
    ],
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   "RevenueBase Inc": {
    "name": "RevenueBase Inc",
@@ -4147,7 +4228,7 @@
     }
    ],
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   "Hugging Face": {
    "name": "Hugging Face",
@@ -4228,7 +4309,7 @@
     }
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   "Chainguard": {
    "name": "Chainguard",
@@ -4318,32 +4399,25 @@
     }
    ],
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   "Mercor": {
    "name": "Mercor",
-   "open": 2,
+   "open": 1,
    "eu": 0,
    "roles": {
-    "Yazılım (genel)": 1,
-    "Frontend": 1
+    "Backend": 1
    },
    "jobs": [
     {
-     "id": "mercor-electrical-test-automation-engineer-27845e",
-     "url": "https://gocmeden.hellobasalt.dev/is/mercor-electrical-test-automation-engineer-27845e/",
-     "title": "Electrical Test Automation Engineer",
-     "eligibility": "acik"
-    },
-    {
-     "id": "mercor-frontend-developer-fully-remote-upto-85-hr-b50d50",
-     "url": "https://gocmeden.hellobasalt.dev/is/mercor-frontend-developer-fully-remote-upto-85-hr-b50d50/",
-     "title": "Frontend Developer - Fully Remote | Upto $85/hr",
+     "id": "mercor-backend-developer-fully-remote-upto-85-hr-fc4624",
+     "url": "https://gocmeden.hellobasalt.dev/is/mercor-backend-developer-fully-remote-upto-85-hr-fc4624/",
+     "title": "Backend Developer - Fully Remote | Upto $85/hr",
      "eligibility": "acik"
     }
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   "ElevenLabs": {
    "name": "ElevenLabs",
@@ -4373,7 +4447,7 @@
     }
    ],
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   "Apparatus.ai": {
    "name": "Apparatus.ai",
@@ -4409,7 +4483,7 @@
     }
    ],
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   "Numrah": {
    "name": "Numrah",
@@ -4436,7 +4510,7 @@
     }
    ],
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   "We The Flywheel": {
    "name": "We The Flywheel",
@@ -4454,7 +4528,7 @@
     }
    ],
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   "Yodo1": {
    "name": "Yodo1",
@@ -4481,7 +4555,7 @@
     }
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   "Alignerr": {
    "name": "Alignerr",
@@ -4536,7 +4610,7 @@
     }
    ],
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   "mDoc": {
    "name": "mDoc",
@@ -4572,7 +4646,7 @@
     }
    ],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   "Honeycomb": {
    "name": "Honeycomb",
@@ -4615,7 +4689,7 @@
     }
    ],
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   "Storyblok": {
    "name": "Storyblok",
@@ -4640,7 +4714,7 @@
     }
    ],
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   "StaysUp": {
    "name": "StaysUp",
@@ -4658,7 +4732,7 @@
     }
    ],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   "Turing": {
    "name": "Turing",
@@ -4703,7 +4777,7 @@
     }
    ],
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   "Acumen Fund, Inc.": {
    "name": "Acumen Fund, Inc.",
@@ -4716,19 +4790,10 @@
   },
   "Avail Project": {
    "name": "Avail Project",
-   "open": 1,
+   "open": 0,
    "eu": 0,
-   "roles": {
-    "Tasarım": 1
-   },
-   "jobs": [
-    {
-     "id": "avail-project-senior-graphic-designer-082bd8",
-     "url": "https://gocmeden.hellobasalt.dev/is/avail-project-senior-graphic-designer-082bd8/",
-     "title": "Senior Graphic Designer",
-     "eligibility": "acik"
-    }
-   ],
+   "roles": {},
+   "jobs": [],
    "first_seen": "2026-12-06",
    "last_seen": "2026-12-10"
   },
@@ -4743,19 +4808,10 @@
   },
   "Hercules": {
    "name": "Hercules",
-   "open": 1,
+   "open": 0,
    "eu": 0,
-   "roles": {
-    "Yazılım (genel)": 1
-   },
-   "jobs": [
-    {
-     "id": "hercules-technical-customer-support-engineer-emea-a30412",
-     "url": "https://gocmeden.hellobasalt.dev/is/hercules-technical-customer-support-engineer-emea-a30412/",
-     "title": "Technical Customer Support Engineer, EMEA",
-     "eligibility": "acik"
-    }
-   ],
+   "roles": {},
+   "jobs": [],
    "first_seen": "2026-12-06",
    "last_seen": "2026-12-10"
   },
@@ -4784,7 +4840,7 @@
     }
    ],
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   "Literal Labs": {
    "name": "Literal Labs",
@@ -4802,7 +4858,7 @@
     }
    ],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   "Аrctic7": {
    "name": "Аrctic7",
@@ -4826,7 +4882,7 @@
     }
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   "AI Sound Lab": {
    "name": "AI Sound Lab",
@@ -4844,7 +4900,7 @@
     }
    ],
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   "David Kennedy Recruitment": {
    "name": "David Kennedy Recruitment",
@@ -4862,7 +4918,7 @@
     }
    ],
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   "EULER": {
    "name": "EULER",
@@ -4875,19 +4931,10 @@
   },
   "Hivex": {
    "name": "Hivex",
-   "open": 1,
+   "open": 0,
    "eu": 0,
-   "roles": {
-    "Mobil": 1
-   },
-   "jobs": [
-    {
-     "id": "hivex-flutter-developer-9bc5c2",
-     "url": "https://gocmeden.hellobasalt.dev/is/hivex-flutter-developer-9bc5c2/",
-     "title": "Flutter Developer",
-     "eligibility": "acik"
-    }
-   ],
+   "roles": {},
+   "jobs": [],
    "first_seen": "2026-12-06",
    "last_seen": "2026-12-10"
   },
@@ -4907,7 +4954,7 @@
     }
    ],
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   "McGaw": {
    "name": "McGaw",
@@ -4925,7 +4972,7 @@
     }
    ],
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   "Nord Security": {
    "name": "Nord Security",
@@ -4952,7 +4999,7 @@
     }
    ],
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   "Provectus": {
    "name": "Provectus",
@@ -4970,7 +5017,7 @@
     }
    ],
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   "REW Technology": {
    "name": "REW Technology",
@@ -4988,7 +5035,7 @@
     }
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   "Attio": {
    "name": "Attio",
@@ -5006,7 +5053,7 @@
     }
    ],
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   "Elastic": {
    "name": "Elastic",
@@ -5024,7 +5071,7 @@
     }
    ],
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   "Greenbone AG": {
    "name": "Greenbone AG",
@@ -5117,7 +5164,7 @@
     }
    ],
    "first_seen": "2026-10-16",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   "Defuse Labs": {
    "name": "Defuse Labs",
@@ -5135,7 +5182,7 @@
     }
    ],
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   "Intermedia": {
    "name": "Intermedia",
@@ -5153,7 +5200,43 @@
     }
    ],
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
+  },
+  "Algotery": {
+   "name": "Algotery",
+   "open": 1,
+   "eu": 0,
+   "roles": {
+    "DevOps / SRE / Cloud": 1
+   },
+   "jobs": [
+    {
+     "id": "algotery-cloud-architect-5abc89",
+     "url": "https://gocmeden.hellobasalt.dev/is/algotery-cloud-architect-5abc89/",
+     "title": "Cloud Architect",
+     "eligibility": "acik"
+    }
+   ],
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
+  },
+  "Danaher": {
+   "name": "Danaher",
+   "open": 1,
+   "eu": 0,
+   "roles": {
+    "DevOps / SRE / Cloud": 1
+   },
+   "jobs": [
+    {
+     "id": "danaher-senior-director-platform-engineering-bc9a2f",
+     "url": "https://gocmeden.hellobasalt.dev/is/danaher-senior-director-platform-engineering-bc9a2f/",
+     "title": "Senior Director, Platform Engineering",
+     "eligibility": "acik"
+    }
+   ],
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
   }
  }
 }
