@@ -2,7 +2,7 @@
 
 Türkiye'de yaşarken başvurabileceğin, şu an açık remote yazılım ilanı olan yabancı şirketler. Liste her sabah [Göçmeden](https://gocmeden.hellobasalt.dev/)'in verisinden kendiliğinden güncellenir.
 
-**Son güncelleme: 2026-12-16** · 62 şirket · Türkiye'ye açık 170 ilan · Türkiye'yi kapsayıp kapsamadığı belirsiz AB/EMEA ilanı 36
+**Son güncelleme: 2026-12-17** · 73 şirket · Türkiye'ye açık 180 ilan · Türkiye'yi kapsayıp kapsamadığı belirsiz AB/EMEA ilanı 41
 
 "Remote" yazan ilanların yarısı Türkiye'den başvuruya kapalı (19 Ekim 2026'da taranan 422 ilanın 211'i): ABD şartı, Türkiye'nin olmadığı ülke listesi, AB çalışma izni. Göçmeden her ilanın metnini okuyup Türkiye'den başvurulabilir mi diye etiketliyor ve kararı veren cümleyi ilandan alıntılıyor. Gerekçe ve alıntı her ilanın Göçmeden sayfasında.
 
@@ -10,67 +10,78 @@ Türkiye'de yaşarken başvurabileceğin, şu an açık remote yazılım ilanı 
 
 | Şirket | Türkiye'ye açık | AB (belirsiz) | Roller | İlanlar |
 |---|---:|---:|---|---|
-| Canonical | 27 | 0 | DevOps / SRE / Cloud, Yazılım (genel), Mühendislik yönetimi, Güvenlik, Backend, Mobil | [Alliances Field Engineer](https://gocmeden.hellobasalt.dev/is/canonical-alliances-field-engineer-ba9923/)<br>[Associate Linux Support Engineer](https://gocmeden.hellobasalt.dev/is/canonical-associate-linux-support-engineer-882c5b/)<br>[C++/Rust Graphics and Windowing System Software Engineer - Mir](https://gocmeden.hellobasalt.dev/is/canonical-c-rust-graphics-and-windowing-system-software-281a70/)<br>[Cloud Engineering Manager](https://gocmeden.hellobasalt.dev/is/canonical-cloud-engineering-manager-82cf90/)<br>[+23 ilan](https://gocmeden.hellobasalt.dev/) |
-| Supabase | 24 | 1 | Yazılım (genel), DevOps / SRE / Cloud, Mühendislik yönetimi, Ürün, Backend, AI / ML, Veri, Güvenlik | [Cloud Platform Engineer](https://gocmeden.hellobasalt.dev/is/supabase-cloud-platform-engineer-07a274/)<br>[Data API Engineer](https://gocmeden.hellobasalt.dev/is/supabase-data-api-engineer-1a4e41/)<br>[Developer Relations Engineer](https://gocmeden.hellobasalt.dev/is/supabase-developer-relations-engineer-e8eae0/)<br>[Engineering Manager - Data API](https://gocmeden.hellobasalt.dev/is/supabase-engineering-manager-data-api-1aaaf2/)<br>[+21 ilan](https://gocmeden.hellobasalt.dev/) |
+| Canonical | 30 | 0 | Yazılım (genel), DevOps / SRE / Cloud, Mühendislik yönetimi, Güvenlik, Backend, Full-stack, Mobil | [Alliances Field Engineer](https://gocmeden.hellobasalt.dev/is/canonical-alliances-field-engineer-ba9923/)<br>[Associate Linux Support Engineer](https://gocmeden.hellobasalt.dev/is/canonical-associate-linux-support-engineer-882c5b/)<br>[C++/Rust Graphics and Windowing System Software Engineer - Mir](https://gocmeden.hellobasalt.dev/is/canonical-c-rust-graphics-and-windowing-system-software-281a70/)<br>[Cloud Engineering Manager](https://gocmeden.hellobasalt.dev/is/canonical-cloud-engineering-manager-82cf90/)<br>[+26 ilan](https://gocmeden.hellobasalt.dev/) |
+| Supabase | 25 | 1 | DevOps / SRE / Cloud, Yazılım (genel), Ürün, Mühendislik yönetimi, AI / ML, Backend, Veri, Güvenlik | [Cloud Platform Engineer](https://gocmeden.hellobasalt.dev/is/supabase-cloud-platform-engineer-07a274/)<br>[Data API Engineer](https://gocmeden.hellobasalt.dev/is/supabase-data-api-engineer-1a4e41/)<br>[Developer Relations Engineer](https://gocmeden.hellobasalt.dev/is/supabase-developer-relations-engineer-e8eae0/)<br>[Engineering Manager - Data API](https://gocmeden.hellobasalt.dev/is/supabase-engineering-manager-data-api-1aaaf2/)<br>[+22 ilan](https://gocmeden.hellobasalt.dev/) |
 | Proxify | 15 | 0 | DevOps / SRE / Cloud, AI / ML, Yazılım (genel), Backend, Full-stack, Güvenlik, QA / Test | [Senior Backend Developer (Python)](https://gocmeden.hellobasalt.dev/is/proxify-senior-backend-developer-python-91dfb9/)<br>[Senior Cybersecurity Engineer](https://gocmeden.hellobasalt.dev/is/proxify-senior-cybersecurity-engineer-e1c92e/)<br>[Senior Data Engineer (PySpark & Cloud Data Platforms)](https://gocmeden.hellobasalt.dev/is/proxify-senior-data-engineer-pyspark-cloud-data-platforms-76087d/)<br>[Senior Data Scientist (Analytics & dbt)](https://gocmeden.hellobasalt.dev/is/proxify-senior-data-scientist-analytics-dbt-35a8ca/)<br>[+11 ilan](https://gocmeden.hellobasalt.dev/) |
 | TensorPass | 11 | 0 | Mobil, Yazılım (genel), DevOps / SRE / Cloud, AI / ML, Tasarım, Ürün, Güvenlik | [AI Engineer](https://gocmeden.hellobasalt.dev/is/tensorpass-ai-engineer-302673/)<br>[Android Engineer](https://gocmeden.hellobasalt.dev/is/tensorpass-android-engineer-ff2c59/)<br>[iOS Engineer](https://gocmeden.hellobasalt.dev/is/tensorpass-ios-engineer-a873a0/)<br>[Partner Engineer, Certified Integrators](https://gocmeden.hellobasalt.dev/is/tensorpass-partner-engineer-certified-integrators-cf52c6/)<br>[+7 ilan](https://gocmeden.hellobasalt.dev/) |
 | Sporty Group | 9 | 2 | Güvenlik, AI / ML, Backend, Full-stack, QA / Test, DevOps / SRE / Cloud | [Applied AI Engineer (LLM)](https://gocmeden.hellobasalt.dev/is/sporty-group-applied-ai-engineer-llm-9eb0fd/)<br>[Backend Software Engineering Team Lead](https://gocmeden.hellobasalt.dev/is/sporty-group-backend-software-engineering-team-lead-a10753/) (AB)<br>[Blue Team Security Specialist](https://gocmeden.hellobasalt.dev/is/sporty-group-blue-team-security-specialist-4a9c1d/)<br>[Data Scientist (Europe, Asia)](https://gocmeden.hellobasalt.dev/is/sporty-group-data-scientist-europe-asia-a597b0/)<br>[+7 ilan](https://gocmeden.hellobasalt.dev/) |
 | Metabase | 9 | 1 | Yazılım (genel), Mühendislik yönetimi, Tasarım, Güvenlik, DevOps / SRE / Cloud, Backend, Frontend, Ürün | [CI Engineer](https://gocmeden.hellobasalt.dev/is/metabase-ci-engineer-6f1102/)<br>[Engineering Manager](https://gocmeden.hellobasalt.dev/is/metabase-engineering-manager-f5231f/)<br>[Product Designer](https://gocmeden.hellobasalt.dev/is/metabase-product-designer-53f2d9/)<br>[Security Engineer](https://gocmeden.hellobasalt.dev/is/metabase-security-engineer-ba3585/)<br>[+6 ilan](https://gocmeden.hellobasalt.dev/) |
-| Camunda | 8 | 0 | Yazılım (genel), Mühendislik yönetimi, Tasarım, Backend | [Engineering Manager - Infrastructure](https://gocmeden.hellobasalt.dev/is/camunda-engineering-manager-infrastructure-239445/)<br>[Forward Deployed Engineer](https://gocmeden.hellobasalt.dev/is/camunda-forward-deployed-engineer-81b88f/)<br>[Manager, Engineering - Identity](https://gocmeden.hellobasalt.dev/is/camunda-manager-engineering-identity-561dcb/)<br>[Senior Architect, Enterprise Agentic Automation (Delivery, Solution & Process Re-Design)](https://gocmeden.hellobasalt.dev/is/camunda-senior-architect-enterprise-agentic-automation-ec1655/)<br>[+4 ilan](https://gocmeden.hellobasalt.dev/) |
+| Camunda | 7 | 0 | Yazılım (genel), Mühendislik yönetimi, Tasarım, Backend | [Engineering Manager - Infrastructure](https://gocmeden.hellobasalt.dev/is/camunda-engineering-manager-infrastructure-239445/)<br>[Forward Deployed Engineer](https://gocmeden.hellobasalt.dev/is/camunda-forward-deployed-engineer-81b88f/)<br>[Manager, Engineering - Identity](https://gocmeden.hellobasalt.dev/is/camunda-manager-engineering-identity-561dcb/)<br>[Senior Architect, Enterprise Agentic Automation (Delivery, Solution & Process Re-Design)](https://gocmeden.hellobasalt.dev/is/camunda-senior-architect-enterprise-agentic-automation-ec1655/)<br>[+3 ilan](https://gocmeden.hellobasalt.dev/) |
 | Railway | 7 | 0 | Yazılım (genel), DevOps / SRE / Cloud, Full-stack | [Infra Engineer - Datacenters](https://gocmeden.hellobasalt.dev/is/railway-infra-engineer-datacenters-66065d/)<br>[Infrastructure Engineer](https://gocmeden.hellobasalt.dev/is/railway-infrastructure-engineer-06a34b/)<br>[Senior Full-Stack Engineer - Product](https://gocmeden.hellobasalt.dev/is/railway-senior-full-stack-engineer-product-5db55c/)<br>[Senior Infra Engineer: Baremetal Orchestration](https://gocmeden.hellobasalt.dev/is/railway-senior-infra-engineer-baremetal-orchestration-167b2e/)<br>[+3 ilan](https://gocmeden.hellobasalt.dev/) |
-| Spotter Labs | 5 | 0 | AI / ML, Ürün | [Product Manager -- Remote](https://gocmeden.hellobasalt.dev/is/spotter-labs-product-manager-remote-67648c/)<br>[Quality Assurance Engineer -- Junior Product Manager \| AI / Trucking](https://gocmeden.hellobasalt.dev/is/spotter-labs-quality-assurance-engineer-junior-product-bdcc99/)<br>[Remote Backend Django Engineer – AI & Algorithmic Systems](https://gocmeden.hellobasalt.dev/is/spotter-labs-remote-backend-django-engineer-ai-algorithmic-c30e30/)<br>[Remote FullStack Engineer – React + Django – AI Systems](https://gocmeden.hellobasalt.dev/is/spotter-labs-remote-fullstack-engineer-react-django-ai-939fd4/)<br>[+1 ilan](https://gocmeden.hellobasalt.dev/) |
 | RevenueCat | 4 | 0 | Güvenlik, AI / ML, Ürün, DevOps / SRE / Cloud | [Senior Application Security Engineer](https://gocmeden.hellobasalt.dev/is/revenuecat-senior-application-security-engineer-dd4ee0/)<br>[Senior Data Scientist, Product](https://gocmeden.hellobasalt.dev/is/revenuecat-senior-data-scientist-product-d8bd6d/)<br>[Senior Product Manager, Ad Monetization](https://gocmeden.hellobasalt.dev/is/revenuecat-senior-product-manager-ad-monetization-16fa52/)<br>[Site Reliability Engineer - SWE](https://gocmeden.hellobasalt.dev/is/revenuecat-site-reliability-engineer-swe-396819/) |
-| Xperteez Technology | 4 | 0 | Full-stack, AI / ML, DevOps / SRE / Cloud | [🌍 Junior Machine Learning Engineer, Remote- Contract](https://gocmeden.hellobasalt.dev/is/xperteez-technology-junior-machine-learning-engineer-remote-4754d2/)<br>[Senior Software Engineer, Remote - Contract](https://gocmeden.hellobasalt.dev/is/xperteez-technology-senior-software-engineer-remote-contract-d8d82c/)<br>[Sr. Full-Stack Software Engineer \| Remote - Contract](https://gocmeden.hellobasalt.dev/is/xperteez-technology-sr-full-stack-software-engineer-remote-9cf7e9/)<br>[Sr. Full-Stack Software Engineer, Remote- Contract](https://gocmeden.hellobasalt.dev/is/xperteez-technology-sr-full-stack-software-engineer-remote-2cf7e8/) |
-| fal | 3 | 0 | AI / ML, DevOps / SRE / Cloud | [AI-Native Game Dev or Artist](https://gocmeden.hellobasalt.dev/is/fal-ai-native-game-dev-or-artist-9d8fd6/)<br>[Machine Learning Engineer, Reliability](https://gocmeden.hellobasalt.dev/is/fal-machine-learning-engineer-reliability-958116/)<br>[Software Engineer, Site Reliability](https://gocmeden.hellobasalt.dev/is/fal-software-engineer-site-reliability-4356f0/) |
 | Hostaway | 3 | 0 | Ürün, AI / ML | [Senior Backend Engineer, AI Platform - 100% Remote - Europe](https://gocmeden.hellobasalt.dev/is/hostaway-senior-backend-engineer-ai-platform-100-remote-f6ce4d/)<br>[Senior Product Manager, Core Product - 100% Remote - EMEA](https://gocmeden.hellobasalt.dev/is/hostaway-senior-product-manager-core-product-100-remote-emea-8f22dd/)<br>[Staff Product Manager, Money Movement - 100% Remote - EMEA](https://gocmeden.hellobasalt.dev/is/hostaway-staff-product-manager-money-movement-100-remote-569ed5/) |
+| Outgoing | 3 | 0 | Full-stack, Backend | [Senior Engineer — Global Knowledge Graph](https://gocmeden.hellobasalt.dev/is/outgoing-senior-engineer-global-knowledge-graph-d5beed/)<br>[Senior Product Engineer — Agentic Consumer Experience](https://gocmeden.hellobasalt.dev/is/outgoing-senior-product-engineer-agentic-consumer-experience-31998d/)<br>[Senior Product Engineer — SMB Platform](https://gocmeden.hellobasalt.dev/is/outgoing-senior-product-engineer-smb-platform-928c2e/) |
+| Powerprozesse | 3 | 0 | AI / ML, DevOps / SRE / Cloud, Tasarım | [Senior AI Agent Engineer, Multi-Agent Systems (100% Remote)](https://gocmeden.hellobasalt.dev/is/powerprozesse-senior-ai-agent-engineer-multi-agent-systems-f07d55/)<br>[Senior DevOps Engineer / SRE (100% Remote)](https://gocmeden.hellobasalt.dev/is/powerprozesse-senior-devops-engineer-sre-100-remote-a7c57d/)<br>[Software-Architect / System-Designer (100% Remote)](https://gocmeden.hellobasalt.dev/is/powerprozesse-software-architect-system-designer-100-remote-636707/) |
 | Sourcegraph | 3 | 0 | AI / ML, Ürün, DevOps / SRE / Cloud | [ML & Agentic Systems Engineer \[IC4\]](https://gocmeden.hellobasalt.dev/is/sourcegraph-ml-agentic-systems-engineer-ic4-799b6b/)<br>[Product Manager \[IC5\]](https://gocmeden.hellobasalt.dev/is/sourcegraph-product-manager-ic5-1ab7f5/)<br>[Site Reliability Engineer \[IC3\]](https://gocmeden.hellobasalt.dev/is/sourcegraph-site-reliability-engineer-ic3-3d1d26/) |
 | Cohere | 2 | 2 | Yazılım (genel), AI / ML | [Forward Deployed Engineer, Agentic Platform (Europe)](https://gocmeden.hellobasalt.dev/is/cohere-forward-deployed-engineer-agentic-platform-europe-d113ec/) (AB)<br>[Member of Technical Staff - Post-Training (Reinforcement Learning & Generalization)](https://gocmeden.hellobasalt.dev/is/cohere-member-of-technical-staff-post-training-reinforcement-004fae/)<br>[Member of Technical Staff, Agent Code](https://gocmeden.hellobasalt.dev/is/cohere-member-of-technical-staff-agent-code-e68997/) (AB)<br>[Staff Technical Program Manager, Machine Learning](https://gocmeden.hellobasalt.dev/is/cohere-staff-technical-program-manager-machine-learning-9cb2d5/) |
+| ElevenLabs | 2 | 1 | Full-stack | [Full-Stack Engineer - Ads Engine](https://gocmeden.hellobasalt.dev/is/elevenlabs-full-stack-engineer-ads-engine-7ce7d7/)<br>[Full-Stack Engineer - Creative Agents](https://gocmeden.hellobasalt.dev/is/elevenlabs-full-stack-engineer-creative-agents-3c04e6/)<br>[Full-Stack Engineer - ElevenCreative Enterprise](https://gocmeden.hellobasalt.dev/is/elevenlabs-full-stack-engineer-elevencreative-enterprise-089159/) (AB) |
+| Arkscale Ventures | 2 | 0 | AI / ML, Yazılım (genel) | [Launch your own AI product: monthly allowance from day one + profit share](https://gocmeden.hellobasalt.dev/is/arkscale-ventures-launch-your-own-ai-product-monthly-cd9401/)<br>[Launch your own software desk: monthly allowance from day one + profit share](https://gocmeden.hellobasalt.dev/is/arkscale-ventures-launch-your-own-software-desk-monthly-cd9401/) |
 | Avalanche | 2 | 0 | Mühendislik yönetimi, Yazılım (genel) | [Senior Engineering Manager, Fortary Platform](https://gocmeden.hellobasalt.dev/is/avalanche-senior-engineering-manager-fortary-platform-907712/)<br>[Staff Engineer, AvalancheGo](https://gocmeden.hellobasalt.dev/is/avalanche-staff-engineer-avalanchego-5bd4d4/) |
 | Binance | 2 | 0 | AI / ML, Ürün | [Binance Accelerator Program - Data Scientist, Analytics](https://gocmeden.hellobasalt.dev/is/binance-binance-accelerator-program-data-scientist-analytics-af841a/)<br>[Binance Accelerator Programm - Product Manager (meme)](https://gocmeden.hellobasalt.dev/is/binance-binance-accelerator-programm-product-manager-meme-130b91/) |
 | Buffer | 2 | 0 | Mühendislik yönetimi, Güvenlik | [Engineering Manager, Growth](https://gocmeden.hellobasalt.dev/is/buffer-engineering-manager-growth-550c33/)<br>[Lead Security Engineer](https://gocmeden.hellobasalt.dev/is/buffer-lead-security-engineer-baddad/) |
+| fal | 2 | 0 | AI / ML, DevOps / SRE / Cloud | [Machine Learning Engineer, Reliability](https://gocmeden.hellobasalt.dev/is/fal-machine-learning-engineer-reliability-958116/)<br>[Software Engineer, Site Reliability](https://gocmeden.hellobasalt.dev/is/fal-software-engineer-site-reliability-4356f0/) |
 | Insider One | 2 | 0 | AI / ML, Güvenlik | [Junior Software Engineer (Backend, AI-Enabled) — Remote](https://gocmeden.hellobasalt.dev/is/insider-one-junior-software-engineer-backend-ai-enabled-ce8c69/)<br>[Senior Security Engineer - Blue Team](https://gocmeden.hellobasalt.dev/is/insider-one-senior-security-engineer-blue-team-e8687f/) |
-| mDoc | 2 | 0 | AI / ML, Yazılım (genel) | [Lead, ML Scientist](https://gocmeden.hellobasalt.dev/is/mdoc-lead-ml-scientist-0a19ae/)<br>[Lead, Solutions Architect](https://gocmeden.hellobasalt.dev/is/mdoc-lead-solutions-architect-b91da1/) |
+| Lifted (an Upwork Company) | 2 | 0 | Veri, Backend | [#141904 - Senior Data Analyst - SQL, R Shiny and Snowflake](https://gocmeden.hellobasalt.dev/is/lifted-an-upwork-141904-senior-data-analyst-sql-r-shiny-and-127429/)<br>[#144704 - Mid-Senior Data Engineer - Snowflake, AWS and Python (EMEA Hours)](https://gocmeden.hellobasalt.dev/is/lifted-an-upwork-144704-mid-senior-data-engineer-snowflake-24fa88/) |
 | Motu Novu LLC | 2 | 0 | Frontend, Backend | [Front-End Developer (Flex-Time) (Remote/Global)](https://gocmeden.hellobasalt.dev/is/motu-novu-llc-front-end-developer-flex-time-remote-global-9c5ce3/)<br>[PHP Developer (Flex-Time) (Remote/Global)](https://gocmeden.hellobasalt.dev/is/motu-novu-llc-php-developer-flex-time-remote-global-f27f25/) |
 | Consensys | 1 | 2 | Mühendislik yönetimi, Veri | [Engineering Manager, Rewards](https://gocmeden.hellobasalt.dev/is/consensys-engineering-manager-rewards-ae482a/)<br>[Head of Engineering](https://gocmeden.hellobasalt.dev/is/consensys-head-of-engineering-c5ff4b/) (AB)<br>[SOC Analyst](https://gocmeden.hellobasalt.dev/is/consensys-soc-analyst-cf5f7d/) (AB) |
 | AI Sound Lab | 1 | 0 | Full-stack | [Full Stack Product Engineering Lead (TS, Next.js, Cloudflare, Postgres)](https://gocmeden.hellobasalt.dev/is/ai-sound-lab-full-stack-product-engineering-lead-ts-next-js-b1dc64/) |
-| Alpaca | 1 | 0 | Full-stack | [Senior Full Stack Engineer](https://gocmeden.hellobasalt.dev/is/alpaca-senior-full-stack-engineer-7a2bf3/) |
-| AlphaSense | 1 | 0 | AI / ML | [Head of People AI & Automation](https://gocmeden.hellobasalt.dev/is/alphasense-head-of-people-ai-automation-9ee5b4/) |
+| Appetiser Apps | 1 | 0 | Full-stack | [Junior Full-Stack Developer](https://gocmeden.hellobasalt.dev/is/appetiser-apps-junior-full-stack-developer-22032c/) |
 | Banco Plata, S.A., Institución de Banca Múltiple | 1 | 0 | Veri | [Business Analyst Junior \[Antifraud & Disputes\]](https://gocmeden.hellobasalt.dev/is/banco-plata-s-business-analyst-junior-antifraud-disputes-71cc80/) |
-| Birleşmiş Milletler · United Nations Environment Programme | 1 | 0 | Veri | [UNEP Finance Initiative (UNEP FI) Data & Digital Internship](https://gocmeden.hellobasalt.dev/is/birlesmis-milletler-united-unep-finance-initiative-unep-fi-f3ac23/) |
+| Birleşmiş Milletler · Economic and Social Commission for Western Asia | 1 | 0 | Yazılım (genel) | [Senior GRACE App Developer](https://gocmeden.hellobasalt.dev/is/birlesmis-milletler-economic-senior-grace-app-developer-0548d5/) |
 | Carrot | 1 | 0 | Yazılım (genel) | [Software Engineer](https://gocmeden.hellobasalt.dev/is/carrot-software-engineer-99ee2f/) |
 | Danaher | 1 | 0 | DevOps / SRE / Cloud | [Senior Director, Platform Engineering](https://gocmeden.hellobasalt.dev/is/danaher-senior-director-platform-engineering-bc9a2f/) |
-| David Kennedy Recruitment | 1 | 0 | Güvenlik | [Security Lead](https://gocmeden.hellobasalt.dev/is/david-kennedy-recruitment-security-lead-9c2257/) |
 | Defuse Labs | 1 | 0 | Güvenlik | [Senior Security Engineer](https://gocmeden.hellobasalt.dev/is/defuse-labs-senior-security-engineer-6999fb/) |
+| Elevenlabs | 1 | 0 | Yazılım (genel) | [Developer Advocate](https://gocmeden.hellobasalt.dev/is/elevenlabs-developer-advocate-35c647/) |
 | Enveritas | 1 | 0 | Backend | [Backend Software Engineer](https://gocmeden.hellobasalt.dev/is/enveritas-backend-software-engineer-c5c9ea/) |
-| Fortrea | 1 | 0 | Veri | [Statistical Programming Opportunities \| Programmer II, Senior & Principal Levels](https://gocmeden.hellobasalt.dev/is/fortrea-statistical-programming-opportunities-programmer-ii-ffae53/) |
+| FlexQ | 1 | 0 | Full-stack | [Contract Full-Stack Engineer (Electron, TypeScript)](https://gocmeden.hellobasalt.dev/is/flexq-contract-full-stack-engineer-electron-typescript-5d3b79/) |
+| half radiation llc | 1 | 0 | Güvenlik | [offensive security / red team engineer (full-time or fractional)](https://gocmeden.hellobasalt.dev/is/half-radiation-llc-offensive-security-red-team-engineer-full-c7a499/) |
+| HIGHSCALE | 1 | 0 | Full-stack | [Software Engineer](https://gocmeden.hellobasalt.dev/is/highscale-software-engineer-684f4e/) |
 | iLogos Game Studios | 1 | 0 | Tasarım | [2D UI Motion Designer / Spine Animator](https://gocmeden.hellobasalt.dev/is/ilogos-game-studios-2d-ui-motion-designer-spine-animator-ae8cf0/) |
 | Juakali | 1 | 0 | DevOps / SRE / Cloud | [Senior DevOps Engineer](https://gocmeden.hellobasalt.dev/is/juakali-senior-devops-engineer-b84391/) |
-| Lifted (an Upwork Company) | 1 | 0 | Veri | [#141904 - Senior Data Analyst - SQL, R Shiny and Snowflake](https://gocmeden.hellobasalt.dev/is/lifted-an-upwork-141904-senior-data-analyst-sql-r-shiny-and-127429/) |
 | Mastra YC'25 | 1 | 0 | AI / ML | [AI Engineer](https://gocmeden.hellobasalt.dev/is/mastra-yc-25-ai-engineer-856127/) |
 | micro1 | 1 | 0 | AI / ML | [Junior Machine Learning Engineer](https://gocmeden.hellobasalt.dev/is/micro1-junior-machine-learning-engineer-fe3564/) |
-| Notabene | 1 | 0 | Backend | [Staff Backend Software Engineer](https://gocmeden.hellobasalt.dev/is/notabene-staff-backend-software-engineer-362a0d/) |
+| Ojin | 1 | 0 | DevOps / SRE / Cloud | [Staff Platform Engineer](https://gocmeden.hellobasalt.dev/is/ojin-staff-platform-engineer-959940/) |
 | Proofline | 1 | 0 | Yazılım (genel) | [Founding Staff / Principal Engineer](https://gocmeden.hellobasalt.dev/is/proofline-founding-staff-principal-engineer-0a09ca/) |
 | Scopic | 1 | 0 | QA / Test | [Remote Meteorology Software QA](https://gocmeden.hellobasalt.dev/is/scopic-remote-meteorology-software-qa-eb5e94/) |
+| ShortPoint Inc. | 1 | 0 | AI / ML | [Software Security Engineer (AI-native, Remote)](https://gocmeden.hellobasalt.dev/is/shortpoint-inc-software-security-engineer-ai-native-remote-9c4c7b/) |
+| Soupah | 1 | 0 | Tasarım | [UI/UX Designer, wealth dashboard](https://gocmeden.hellobasalt.dev/is/soupah-ui-ux-designer-wealth-dashboard-891abb/) |
+| Starloom AI | 1 | 0 | AI / ML | [Founding Backend Engineer (Go), Founding AI Engineer](https://gocmeden.hellobasalt.dev/is/starloom-ai-founding-backend-engineer-go-founding-ai-716ce9/) |
+| Synthlane Technologies Private Limited | 1 | 0 | AI / ML | [Agentic AI Lead (Architect)](https://gocmeden.hellobasalt.dev/is/synthlane-technologies-private-agentic-ai-lead-architect-2c88cb/) |
 | TECHFUND | 1 | 0 | AI / ML | [AI Security Engineer](https://gocmeden.hellobasalt.dev/is/techfund-ai-security-engineer-af53fb/) |
 | Tether / Holepunch | 1 | 0 | Backend | [Senior Node.js Software Engineer](https://gocmeden.hellobasalt.dev/is/tether-holepunch-senior-node-js-software-engineer-eaab9f/) |
+| Tripledot Studios | 1 | 0 | Yazılım (genel) | [Unity Game Developer](https://gocmeden.hellobasalt.dev/is/tripledot-studios-unity-game-developer-0f92f5/) |
 | VAme Ltd | 1 | 0 | Tasarım | [Ecommerce Graphic Designer](https://gocmeden.hellobasalt.dev/is/vame-ltd-ecommerce-graphic-designer-bd8f6f/) |
 | We The Flywheel | 1 | 0 | QA / Test | [Agentic QA Engineer](https://gocmeden.hellobasalt.dev/is/we-the-flywheel-agentic-qa-engineer-626cf8/) |
+| Wendt Partners  | 1 | 0 | Yazılım (genel) | [Technical Project Lead Manager, HubSpot Integrations & Migrations](https://gocmeden.hellobasalt.dev/is/wendt-partners-technical-project-lead-manager-hubspot-982844/) |
+| Xperteez Technology | 1 | 0 | AI / ML | [🌍 Junior Machine Learning Engineer, Remote- Contract](https://gocmeden.hellobasalt.dev/is/xperteez-technology-junior-machine-learning-engineer-remote-4754d2/) |
 | ClickHouse | 0 | 7 | Yazılım (genel), Mühendislik yönetimi, Güvenlik, QA / Test, Tasarım, Frontend | [Engineering Manager - Control Plane Platform Engineer](https://gocmeden.hellobasalt.dev/is/clickhouse-engineering-manager-control-plane-platform-adf6df/) (AB)<br>[Offensive Security Engineer - EMEA](https://gocmeden.hellobasalt.dev/is/clickhouse-offensive-security-engineer-emea-2773db/) (AB)<br>[QA Engineer - Core Database (remote)](https://gocmeden.hellobasalt.dev/is/clickhouse-qa-engineer-core-database-remote-65d482/) (AB)<br>[Senior Design Engineer - Design System & Platform UI](https://gocmeden.hellobasalt.dev/is/clickhouse-senior-design-engineer-design-system-platform-ui-8c2a64/) (AB)<br>[+3 ilan](https://gocmeden.hellobasalt.dev/) |
-| Wayflyer | 0 | 3 | Backend, Frontend, Full-stack | [Backend Software Engineer](https://gocmeden.hellobasalt.dev/is/wayflyer-backend-software-engineer-bf6c01/) (AB)<br>[Frontend Software Engineer](https://gocmeden.hellobasalt.dev/is/wayflyer-frontend-software-engineer-ec5050/) (AB)<br>[Full Stack Software Engineer](https://gocmeden.hellobasalt.dev/is/wayflyer-full-stack-software-engineer-7b1a56/) (AB) |
+| Wayflyer | 0 | 4 | Backend, Frontend, Full-stack, Tasarım | [Backend Software Engineer](https://gocmeden.hellobasalt.dev/is/wayflyer-backend-software-engineer-bf6c01/) (AB)<br>[Frontend Software Engineer](https://gocmeden.hellobasalt.dev/is/wayflyer-frontend-software-engineer-ec5050/) (AB)<br>[Full Stack Software Engineer](https://gocmeden.hellobasalt.dev/is/wayflyer-full-stack-software-engineer-7b1a56/) (AB)<br>[Senior Product Designer](https://gocmeden.hellobasalt.dev/is/wayflyer-senior-product-designer-2a1fa9/) (AB) |
+| Playson | 0 | 3 | Yazılım (genel), Backend | [Senior Backend Engineer (Boosters)](https://gocmeden.hellobasalt.dev/is/playson-senior-backend-engineer-boosters-d646fd/) (AB)<br>[Senior Integration Engineer](https://gocmeden.hellobasalt.dev/is/playson-senior-integration-engineer-3f4ee5/) (AB)<br>[Senior Software Engineer (Game Engine)](https://gocmeden.hellobasalt.dev/is/playson-senior-software-engineer-game-engine-6cec58/) (AB) |
 | Linear | 0 | 2 | Yazılım (genel), Tasarım | [Developer Relations](https://gocmeden.hellobasalt.dev/is/linear-developer-relations-cce800/) (AB)<br>[Production Designer](https://gocmeden.hellobasalt.dev/is/linear-production-designer-4e98fa/) (AB) |
 | Pennylane | 0 | 2 | Backend, Full-stack | [Senior Backend Software Engineer](https://gocmeden.hellobasalt.dev/is/pennylane-senior-backend-software-engineer-4ef5b0/) (AB)<br>[Senior Fullstack Software Engineer](https://gocmeden.hellobasalt.dev/is/pennylane-senior-fullstack-software-engineer-7552ad/) (AB) |
-| Synthesia | 0 | 2 | Tasarım, Ürün | [Product Designer, Enterprise (Staff/Principal-level)](https://gocmeden.hellobasalt.dev/is/synthesia-product-designer-enterprise-staff-principal-level-aa1cb3/) (AB)<br>[Product Manager, Enterprise (Staff/Principal-level)](https://gocmeden.hellobasalt.dev/is/synthesia-product-manager-enterprise-staff-principal-level-7784ee/) (AB) |
 | Akademeia Technologies | 0 | 1 | Full-stack | [Senior Full-Stack Engineer (React, TypeScript, Supabase)](https://gocmeden.hellobasalt.dev/is/akademeia-technologies-senior-full-stack-engineer-react-f8feaf/) (AB) |
 | Attio | 0 | 1 | Tasarım | [Senior Design Engineer](https://gocmeden.hellobasalt.dev/is/attio-senior-design-engineer-38f648/) (AB) |
 | Axion Lab | 0 | 1 | Full-stack | [Founding Product Engineer](https://gocmeden.hellobasalt.dev/is/axion-lab-founding-product-engineer-986a78/) (AB) |
 | Better Stack | 0 | 1 | Yazılım (genel) | [Full-stack Engineer](https://gocmeden.hellobasalt.dev/is/better-stack-full-stack-engineer-i-2fad5a/) (AB) |
 | Cloudbeds | 0 | 1 | Yazılım (genel) | [Staff Software Engineer - Revenue Intelligence](https://gocmeden.hellobasalt.dev/is/cloudbeds-staff-software-engineer-revenue-intelligence-f0499e/) (AB) |
 | Distru | 0 | 1 | AI / ML | [AI Product Engineer](https://gocmeden.hellobasalt.dev/is/distru-ai-product-engineer-7de296/) (AB) |
+| Ensono | 0 | 1 | AI / ML | [AI Software Engineer](https://gocmeden.hellobasalt.dev/is/ensono-ai-software-engineer-0ae287/) (AB) |
 | Lightdash | 0 | 1 | Yazılım (genel) | [Analytics Engineering Advocate - Europe](https://gocmeden.hellobasalt.dev/is/lightdash-analytics-engineering-advocate-europe-887029/) (AB) |
 | Literal Labs | 0 | 1 | AI / ML | [Full Stack, FDE, ML Eng, ML Researcher, DevOps](https://gocmeden.hellobasalt.dev/is/literal-labs-full-stack-fde-ml-eng-ml-researcher-devops-8835e0/) (AB) |
 | Resend | 0 | 1 | Yazılım (genel) | [Software Engineer, Trust & Safety](https://gocmeden.hellobasalt.dev/is/resend-software-engineer-trust-safety-bbaf6e/) (AB) |
 | StaysUp | 0 | 1 | AI / ML | [AI Engineer / Founding Engineer](https://gocmeden.hellobasalt.dev/is/staysup-ai-engineer-founding-engineer-49612f/) (AB) |
 | Storyblok | 0 | 1 | QA / Test | [Senior QA Engineer - Europe (m/w/d)](https://gocmeden.hellobasalt.dev/is/storyblok-senior-qa-engineer-europe-m-w-d-511732/) (AB) |
+| Synthesia | 0 | 1 | Tasarım | [Product Designer, Enterprise (Staff/Principal-level)](https://gocmeden.hellobasalt.dev/is/synthesia-product-designer-enterprise-staff-principal-level-aa1cb3/) (AB) |
 | Virtusan | 0 | 1 | AI / ML | [Senior AI Engineer](https://gocmeden.hellobasalt.dev/is/virtusan-senior-ai-engineer-b14c1d/) (AB) |
 
 ## Daha önce listede olan şirketler
@@ -79,7 +90,14 @@ Türkiye'de yaşarken başvurabileceğin, şu an açık remote yazılım ilanı 
 
 | Şirket | Son görülme | İlk görülme |
 |---|---|---|
-| ElevenLabs | 2026-12-15 | 2026-12-01 |
+| Alpaca | 2026-12-16 | 2026-11-12 |
+| AlphaSense | 2026-12-16 | 2026-12-04 |
+| Birleşmiş Milletler · United Nations Environment Programme | 2026-12-16 | 2026-10-18 |
+| David Kennedy Recruitment | 2026-12-16 | 2026-12-07 |
+| Fortrea | 2026-12-16 | 2026-11-27 |
+| mDoc | 2026-12-16 | 2026-12-04 |
+| Notabene | 2026-12-16 | 2026-11-09 |
+| Spotter Labs | 2026-12-16 | 2026-12-03 |
 | finbyte GmbH | 2026-12-15 | 2026-11-27 |
 | Tide | 2026-12-15 | 2026-12-03 |
 | TRM Labs | 2026-12-15 | 2026-11-08 |
@@ -92,7 +110,6 @@ Türkiye'de yaşarken başvurabileceğin, şu an açık remote yazılım ilanı 
 | Sezzle | 2026-12-14 | 2026-11-18 |
 | Superside | 2026-12-14 | 2026-10-22 |
 | UNICEF | 2026-12-14 | 2026-10-18 |
-| Appetiser Apps | 2026-12-13 | 2026-11-09 |
 | Elastic | 2026-12-13 | 2026-12-09 |
 | GT | 2026-12-13 | 2026-10-25 |
 | Polar | 2026-12-13 | 2026-11-11 |
@@ -105,7 +122,6 @@ Türkiye'de yaşarken başvurabileceğin, şu an açık remote yazılım ilanı 
 | Reedsy | 2026-12-12 | 2026-11-10 |
 | REW Technology | 2026-12-12 | 2026-12-08 |
 | Solidgate | 2026-12-12 | 2026-12-12 |
-| Soupah | 2026-12-12 | 2026-12-12 |
 | Аrctic7 | 2026-12-12 | 2026-12-08 |
 | AMS Accelerate IT | 2026-12-11 | 2026-10-16 |
 | Commencis (Commencis Teknoloji A.Ş.) | 2026-12-11 | 2026-10-16 |
@@ -118,7 +134,6 @@ Türkiye'de yaşarken başvurabileceğin, şu an açık remote yazılım ilanı 
 | Acumen Fund, Inc. | 2026-12-09 | 2026-12-05 |
 | Birleşmiş Milletler · Office of Information and Communications Technology | 2026-12-09 | 2026-12-02 |
 | Customer.io | 2026-12-09 | 2026-10-16 |
-| Elevenlabs | 2026-12-09 | 2026-10-19 |
 | EULER | 2026-12-09 | 2026-12-07 |
 | Greenbone AG | 2026-12-09 | 2026-12-09 |
 | Oyster HR | 2026-12-09 | 2026-10-16 |
@@ -168,7 +183,6 @@ Türkiye'de yaşarken başvurabileceğin, şu an açık remote yazılım ilanı 
 | MixRank | 2026-11-30 | 2026-11-02 |
 | Modash.io | 2026-11-30 | 2026-10-16 |
 | Opsfleet | 2026-11-30 | 2026-11-03 |
-| Playson | 2026-11-30 | 2026-10-16 |
 | Portcast | 2026-11-30 | 2026-11-09 |
 | Produktively | 2026-11-30 | 2026-11-26 |
 | River | 2026-11-30 | 2026-10-16 |
@@ -199,7 +213,6 @@ Türkiye'de yaşarken başvurabileceğin, şu an açık remote yazılım ilanı 
 | Acronis | 2026-11-26 | 2026-11-22 |
 | Elvoro | 2026-11-26 | 2026-10-25 |
 | IRIUM Portugal | 2026-11-26 | 2026-11-22 |
-| Powerprozesse | 2026-11-26 | 2026-10-22 |
 | saas.group | 2026-11-26 | 2026-10-16 |
 | Stillfront | 2026-11-26 | 2026-11-22 |
 | WhiteTech | 2026-11-26 | 2026-11-12 |
@@ -271,7 +284,6 @@ Türkiye'de yaşarken başvurabileceğin, şu an açık remote yazılım ilanı 
 | Remotebase | 2026-11-09 | 2026-11-08 |
 | Solution Community | 2026-11-09 | 2026-11-05 |
 | TELUS Digital | 2026-11-09 | 2026-11-08 |
-| Tripledot Studios | 2026-11-09 | 2026-11-05 |
 | Babou AI | 2026-11-08 | 2026-11-04 |
 | Human Power BG | 2026-11-08 | 2026-11-04 |
 | Tether Operations Limited | 2026-11-08 | 2026-10-16 |
@@ -295,7 +307,6 @@ Türkiye'de yaşarken başvurabileceğin, şu an açık remote yazılım ilanı 
 | Buoyant | 2026-11-02 | 2026-10-16 |
 | MaFi Games | 2026-11-02 | 2026-10-16 |
 | Mastra | 2026-11-02 | 2026-10-16 |
-| Ojin | 2026-11-02 | 2026-10-16 |
 | Pairio | 2026-11-02 | 2026-10-16 |
 | Revieve Oy | 2026-11-02 | 2026-10-16 |
 | SumatoSoft | 2026-11-02 | 2026-10-17 |
@@ -314,7 +325,6 @@ Türkiye'de yaşarken başvurabileceğin, şu an açık remote yazılım ilanı 
 | DataKrew Pvt. Ltd. | 2026-10-30 | 2026-10-27 |
 | OPSWAT | 2026-10-30 | 2026-10-27 |
 | Arora Media LLC | 2026-10-29 | 2026-10-26 |
-| Birleşmiş Milletler · Economic and Social Commission for Western Asia | 2026-10-29 | 2026-10-18 |
 | DeepHealth | 2026-10-29 | 2026-10-27 |
 | Distribusion Technologies GmbH | 2026-10-29 | 2026-10-22 |
 | Imagine Worldwide | 2026-10-29 | 2026-10-26 |
