@@ -784,13 +784,20 @@
   },
   "Clera": {
    "name": "Clera",
-   "open": 2,
+   "open": 3,
    "eu": 0,
    "roles": {
+    "DevOps / SRE / Cloud": 1,
     "Backend": 1,
     "Mobil": 1
    },
    "jobs": [
+    {
+     "id": "clera-core-systems-engineer-46fdeb",
+     "url": "https://gocmeden.hellobasalt.dev/is/clera-core-systems-engineer-46fdeb/",
+     "title": "Core Systems Engineer",
+     "eligibility": "acik"
+    },
     {
      "id": "clera-senior-backend-engineer-real-time-data-98a3d1",
      "url": "https://gocmeden.hellobasalt.dev/is/clera-senior-backend-engineer-real-time-data-98a3d1/",
@@ -1996,8 +2003,8 @@
    },
    "jobs": [
     {
-     "id": "everai-llm-engineer-post-training-remote-turkey-bdebae",
-     "url": "https://gocmeden.hellobasalt.dev/is/everai-llm-engineer-post-training-remote-turkey-bdebae/",
+     "id": "everai-llm-engineer-post-training-remote-turkey-8bb4c7",
+     "url": "https://gocmeden.hellobasalt.dev/is/everai-llm-engineer-post-training-remote-turkey-8bb4c7/",
      "title": "LLM Engineer — Post-Training (Remote - Turkey)",
      "eligibility": "acik"
     }
@@ -3231,10 +3238,10 @@
   },
   "G2i Inc.": {
    "name": "G2i Inc.",
-   "open": 14,
+   "open": 16,
    "eu": 0,
    "roles": {
-    "AI / ML": 14
+    "AI / ML": 16
    },
    "jobs": [
     {
@@ -3244,9 +3251,21 @@
      "eligibility": "acik"
     },
     {
+     "id": "g2i-inc-software-engineer-bioinformatics-ai-task-creation-2fc030",
+     "url": "https://gocmeden.hellobasalt.dev/is/g2i-inc-software-engineer-bioinformatics-ai-task-creation-2fc030/",
+     "title": "Software Engineer, Bioinformatics (AI Task Creation)",
+     "eligibility": "acik"
+    },
+    {
      "id": "g2i-inc-software-engineer-chemistry-and-materials-science-ai-c9530f",
      "url": "https://gocmeden.hellobasalt.dev/is/g2i-inc-software-engineer-chemistry-and-materials-science-ai-c9530f/",
      "title": "Software Engineer, Chemistry and Materials Science (AI Task Creation)",
+     "eligibility": "acik"
+    },
+    {
+     "id": "g2i-inc-software-engineer-data-databases-and-storage-ai-task-5f8795",
+     "url": "https://gocmeden.hellobasalt.dev/is/g2i-inc-software-engineer-data-databases-and-storage-ai-task-5f8795/",
+     "title": "Software Engineer, Data, Databases and Storage (AI Task Creation)",
      "eligibility": "acik"
     },
     {
@@ -4474,16 +4493,23 @@
   },
   "Mercor": {
    "name": "Mercor",
-   "open": 1,
+   "open": 2,
    "eu": 0,
    "roles": {
-    "Mobil": 1
+    "Mobil": 1,
+    "AI / ML": 1
    },
    "jobs": [
     {
      "id": "mercor-android-developer-macos-specialist-245b8f",
      "url": "https://gocmeden.hellobasalt.dev/is/mercor-android-developer-macos-specialist-245b8f/",
      "title": "Android Developer - macOS Specialist",
+     "eligibility": "acik"
+    },
+    {
+     "id": "mercor-backend-engineer-ai-coding-agent-fa6809",
+     "url": "https://gocmeden.hellobasalt.dev/is/mercor-backend-engineer-ai-coding-agent-fa6809/",
+     "title": "Backend Engineer - AI Coding Agent",
      "eligibility": "acik"
     }
    ],
@@ -5111,8 +5137,8 @@
    },
    "jobs": [
     {
-     "id": "elastic-software-engineer-ii-kibana-platform-security-6b2ec2",
-     "url": "https://gocmeden.hellobasalt.dev/is/elastic-software-engineer-ii-kibana-platform-security-6b2ec2/",
+     "id": "elastic-software-engineer-ii-kibana-platform-security-cbd8e4",
+     "url": "https://gocmeden.hellobasalt.dev/is/elastic-software-engineer-ii-kibana-platform-security-cbd8e4/",
      "title": "Software Engineer II - Kibana Platform Security",
      "eligibility": "eu"
     }
@@ -5590,12 +5616,21 @@
   },
   "Everything": {
    "name": "Everything",
-   "open": 0,
+   "open": 1,
    "eu": 0,
-   "roles": {},
-   "jobs": [],
+   "roles": {
+    "DevOps / SRE / Cloud": 1
+   },
+   "jobs": [
+    {
+     "id": "everything-devops-engineer-db5cbc",
+     "url": "https://gocmeden.hellobasalt.dev/is/everything-devops-engineer-db5cbc/",
+     "title": "DevOps Engineer",
+     "eligibility": "acik"
+    }
+   ],
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27"
+   "last_seen": "2026-12-28"
   }
  }
 }
