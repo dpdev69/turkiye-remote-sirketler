@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "source": "https://gocmeden.hellobasalt.dev/veri/",
  "licence": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/deed.tr). Atıf: Göçmeden, gocmeden.hellobasalt.dev",
  "companies": {
@@ -171,7 +171,7 @@
     }
    ],
    "first_seen": "2026-10-16",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   "Proxify": {
    "name": "Proxify",
@@ -279,7 +279,7 @@
     }
    ],
    "first_seen": "2026-10-16",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   "Canonical": {
    "name": "Canonical",
@@ -477,7 +477,7 @@
     }
    ],
    "first_seen": "2026-10-16",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   "Metabase": {
    "name": "Metabase",
@@ -556,7 +556,7 @@
     }
    ],
    "first_seen": "2026-10-16",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   "Railway": {
    "name": "Railway",
@@ -612,7 +612,7 @@
     }
    ],
    "first_seen": "2026-10-16",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   "Sporty Group": {
    "name": "Sporty Group",
@@ -696,7 +696,7 @@
     }
    ],
    "first_seen": "2026-10-17",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   "Lemon.io": {
    "name": "Lemon.io",
@@ -729,7 +729,7 @@
     }
    ],
    "first_seen": "2026-10-17",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   "micro1": {
    "name": "micro1",
@@ -754,7 +754,7 @@
     }
    ],
    "first_seen": "2026-10-16",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   "UNICEF": {
    "name": "UNICEF",
@@ -844,7 +844,7 @@
     }
    ],
    "first_seen": "2026-10-19",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   "lemon.io": {
    "name": "lemon.io",
@@ -862,7 +862,7 @@
     }
    ],
    "first_seen": "2026-10-16",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   "MailerLite": {
    "name": "MailerLite",
@@ -880,7 +880,7 @@
     }
    ],
    "first_seen": "2026-10-17",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   "Perena": {
    "name": "Perena",
@@ -921,7 +921,7 @@
     }
    ],
    "first_seen": "2026-10-16",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   "Linear": {
    "name": "Linear",
@@ -959,7 +959,7 @@
     }
    ],
    "first_seen": "2026-10-16",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   "Oyster HR": {
    "name": "Oyster HR",
@@ -1065,7 +1065,7 @@
     }
    ],
    "first_seen": "2026-10-17",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   "Customer.io": {
    "name": "Customer.io",
@@ -1119,7 +1119,7 @@
     }
    ],
    "first_seen": "2026-10-16",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   "Flexibits": {
    "name": "Flexibits",
@@ -1320,7 +1320,7 @@
     }
    ],
    "first_seen": "2026-10-16",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   "Search Atlas": {
    "name": "Search Atlas",
@@ -1469,7 +1469,7 @@
     }
    ],
    "first_seen": "2026-10-16",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   "Consensys": {
    "name": "Consensys",
@@ -1494,7 +1494,7 @@
     }
    ],
    "first_seen": "2026-10-16",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   "Bloomreach": {
    "name": "Bloomreach",
@@ -1553,7 +1553,7 @@
     }
    ],
    "first_seen": "2026-10-16",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   "All Gravy": {
    "name": "All Gravy",
@@ -1589,7 +1589,7 @@
     }
    ],
    "first_seen": "2026-10-16",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   "Buoyant": {
    "name": "Buoyant",
@@ -1679,7 +1679,7 @@
     }
    ],
    "first_seen": "2026-10-17",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   "Modash.io": {
    "name": "Modash.io",
@@ -1706,7 +1706,7 @@
     }
    ],
    "first_seen": "2026-10-16",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   "Pairio": {
    "name": "Pairio",
@@ -1818,19 +1818,10 @@
   },
   "saas.group": {
    "name": "saas.group",
-   "open": 1,
+   "open": 0,
    "eu": 0,
-   "roles": {
-    "Yazılım (genel)": 1
-   },
-   "jobs": [
-    {
-     "id": "saas-group-staff-software-engineer-94173c",
-     "url": "https://gocmeden.hellobasalt.dev/is/saas-group-staff-software-engineer-94173c/",
-     "title": "Staff Software Engineer",
-     "eligibility": "acik"
-    }
-   ],
+   "roles": {},
+   "jobs": [],
    "first_seen": "2026-10-16",
    "last_seen": "2027-01-01"
   },
@@ -1934,7 +1925,7 @@
     }
    ],
    "first_seen": "2026-10-22",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   "Ruby Labs": {
    "name": "Ruby Labs",
@@ -2056,54 +2047,17 @@
   "Nebius": {
    "name": "Nebius",
    "open": 0,
-   "eu": 13,
+   "eu": 7,
    "roles": {
-    "DevOps / SRE / Cloud": 7,
-    "AI / ML": 2,
+    "DevOps / SRE / Cloud": 3,
     "Yazılım (genel)": 2,
     "Ürün": 2
    },
    "jobs": [
     {
-     "id": "nebius-senior-infrastructure-cloud-security-engineer-c0fb2e",
-     "url": "https://gocmeden.hellobasalt.dev/is/nebius-senior-infrastructure-cloud-security-engineer-c0fb2e/",
-     "title": "Senior Infrastructure (Cloud) Security Engineer",
-     "eligibility": "eu"
-    },
-    {
-     "id": "nebius-senior-machine-learning-engineer-llm-inference-a17dbb",
-     "url": "https://gocmeden.hellobasalt.dev/is/nebius-senior-machine-learning-engineer-llm-inference-a17dbb/",
-     "title": "Senior Machine Learning Engineer, LLM Inference Optimization",
-     "eligibility": "eu"
-    },
-    {
-     "id": "nebius-senior-ml-engineer-agentic-search-322f3d",
-     "url": "https://gocmeden.hellobasalt.dev/is/nebius-senior-ml-engineer-agentic-search-322f3d/",
-     "title": "Senior ML Engineer (Agentic Search)",
-     "eligibility": "eu"
-    },
-    {
      "id": "nebius-senior-site-reliability-engineer-token-factory-733c89",
      "url": "https://gocmeden.hellobasalt.dev/is/nebius-senior-site-reliability-engineer-token-factory-733c89/",
      "title": "Senior Site Reliability Engineer — Token Factory (Inference Platform)",
-     "eligibility": "eu"
-    },
-    {
-     "id": "nebius-senior-site-reliability-engineer-devtools-b15b58",
-     "url": "https://gocmeden.hellobasalt.dev/is/nebius-senior-site-reliability-engineer-devtools-b15b58/",
-     "title": "Senior Site Reliability Engineer (DevTools)",
-     "eligibility": "eu"
-    },
-    {
-     "id": "nebius-senior-site-reliability-engineer-sre-compute-node-16de6a",
-     "url": "https://gocmeden.hellobasalt.dev/is/nebius-senior-site-reliability-engineer-sre-compute-node-16de6a/",
-     "title": "Senior Site Reliability Engineer (SRE, Compute Node Team)",
-     "eligibility": "eu"
-    },
-    {
-     "id": "nebius-senior-site-reliability-engineer-sre-100828",
-     "url": "https://gocmeden.hellobasalt.dev/is/nebius-senior-site-reliability-engineer-sre-100828/",
-     "title": "Senior Site Reliability Engineer (SRE)",
      "eligibility": "eu"
     },
     {
@@ -2144,7 +2098,7 @@
     }
    ],
    "first_seen": "2026-10-22",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   "Affle 3i Ltd": {
    "name": "Affle 3i Ltd",
@@ -2313,7 +2267,7 @@
     }
    ],
    "first_seen": "2026-10-24",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   "Mercury Business Services": {
    "name": "Mercury Business Services",
@@ -2356,7 +2310,7 @@
     }
    ],
    "first_seen": "2026-10-24",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   "B2spin": {
    "name": "B2spin",
@@ -2459,7 +2413,7 @@
     }
    ],
    "first_seen": "2026-10-25",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   "Impact Brands": {
    "name": "Impact Brands",
@@ -2472,19 +2426,10 @@
   },
   "Insider One": {
    "name": "Insider One",
-   "open": 1,
+   "open": 0,
    "eu": 0,
-   "roles": {
-    "Yazılım (genel)": 1
-   },
-   "jobs": [
-    {
-     "id": "insider-one-engineering-lead-85e4e9",
-     "url": "https://gocmeden.hellobasalt.dev/is/insider-one-engineering-lead-85e4e9/",
-     "title": "Engineering Lead",
-     "eligibility": "acik"
-    }
-   ],
+   "roles": {},
+   "jobs": [],
    "first_seen": "2026-10-24",
    "last_seen": "2027-01-01"
   },
@@ -2522,7 +2467,7 @@
     }
    ],
    "first_seen": "2026-10-24",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   "Mixrank": {
    "name": "Mixrank",
@@ -2612,7 +2557,7 @@
     }
    ],
    "first_seen": "2026-10-24",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   "VOID Interactive": {
    "name": "VOID Interactive",
@@ -2691,7 +2636,7 @@
     }
    ],
    "first_seen": "2026-10-24",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   "Ashby": {
    "name": "Ashby",
@@ -2716,7 +2661,7 @@
     }
    ],
    "first_seen": "2026-10-16",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   "Graswald": {
    "name": "Graswald",
@@ -3049,7 +2994,7 @@
     }
    ],
    "first_seen": "2026-10-17",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   "Myriad360": {
    "name": "Myriad360",
@@ -3412,7 +3357,7 @@
     }
    ],
    "first_seen": "2026-11-04",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   "Human Power BG": {
    "name": "Human Power BG",
@@ -3434,19 +3379,10 @@
   },
   "Proofline": {
    "name": "Proofline",
-   "open": 1,
+   "open": 0,
    "eu": 0,
-   "roles": {
-    "Yazılım (genel)": 1
-   },
-   "jobs": [
-    {
-     "id": "proofline-founding-staff-principal-engineer-0a09ca",
-     "url": "https://gocmeden.hellobasalt.dev/is/proofline-founding-staff-principal-engineer-0a09ca/",
-     "title": "Founding Staff / Principal Engineer",
-     "eligibility": "acik"
-    }
-   ],
+   "roles": {},
+   "jobs": [],
    "first_seen": "2026-11-03",
    "last_seen": "2027-01-01"
   },
@@ -3574,7 +3510,7 @@
     }
    ],
    "first_seen": "2026-11-06",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   "3ive": {
    "name": "3ive",
@@ -3709,7 +3645,7 @@
     }
    ],
    "first_seen": "2026-10-16",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   "HyperHug": {
    "name": "HyperHug",
@@ -3839,19 +3775,10 @@
   },
   "Alpaca": {
    "name": "Alpaca",
-   "open": 1,
+   "open": 0,
    "eu": 0,
-   "roles": {
-    "DevOps / SRE / Cloud": 1
-   },
-   "jobs": [
-    {
-     "id": "alpaca-senior-site-reliability-engineer-af9501",
-     "url": "https://gocmeden.hellobasalt.dev/is/alpaca-senior-site-reliability-engineer-af9501/",
-     "title": "Senior Site Reliability Engineer",
-     "eligibility": "acik"
-    }
-   ],
+   "roles": {},
+   "jobs": [],
    "first_seen": "2026-11-12",
    "last_seen": "2027-01-01"
   },
@@ -4018,7 +3945,7 @@
     }
    ],
    "first_seen": "2026-11-14",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   "Elm AI": {
    "name": "Elm AI",
@@ -4081,7 +4008,7 @@
     }
    ],
    "first_seen": "2026-11-18",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   "Featherless AI": {
    "name": "Featherless AI",
@@ -4108,7 +4035,7 @@
     }
    ],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   "Sezzle": {
    "name": "Sezzle",
@@ -4403,7 +4330,7 @@
     }
    ],
    "first_seen": "2026-11-27",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   "Hugging Face": {
    "name": "Hugging Face",
@@ -4484,7 +4411,7 @@
     }
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   "Chainguard": {
    "name": "Chainguard",
@@ -4580,7 +4507,7 @@
     }
    ],
    "first_seen": "2026-12-01",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   "Mercor": {
    "name": "Mercor",
@@ -4598,7 +4525,7 @@
     }
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   "ElevenLabs": {
    "name": "ElevenLabs",
@@ -4707,7 +4634,7 @@
     }
    ],
    "first_seen": "2026-12-01",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   "Apparatus.ai": {
    "name": "Apparatus.ai",
@@ -4841,7 +4768,7 @@
     }
    ],
    "first_seen": "2026-12-01",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   "mDoc": {
    "name": "mDoc",
@@ -4944,7 +4871,7 @@
     }
    ],
    "first_seen": "2026-12-01",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   "Storyblok": {
    "name": "Storyblok",
@@ -4962,23 +4889,14 @@
     }
    ],
    "first_seen": "2026-12-01",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   "StaysUp": {
    "name": "StaysUp",
    "open": 0,
-   "eu": 1,
-   "roles": {
-    "AI / ML": 1
-   },
-   "jobs": [
-    {
-     "id": "staysup-ai-engineer-founding-engineer-49612f",
-     "url": "https://gocmeden.hellobasalt.dev/is/staysup-ai-engineer-founding-engineer-49612f/",
-     "title": "AI Engineer / Founding Engineer",
-     "eligibility": "eu"
-    }
-   ],
+   "eu": 0,
+   "roles": {},
+   "jobs": [],
    "first_seen": "2026-12-04",
    "last_seen": "2027-01-01"
   },
@@ -5025,7 +4943,7 @@
     }
    ],
    "first_seen": "2026-12-05",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   "Acumen Fund, Inc.": {
    "name": "Acumen Fund, Inc.",
@@ -5088,23 +5006,14 @@
     }
    ],
    "first_seen": "2026-12-06",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   "Literal Labs": {
    "name": "Literal Labs",
    "open": 0,
-   "eu": 1,
-   "roles": {
-    "AI / ML": 1
-   },
-   "jobs": [
-    {
-     "id": "literal-labs-full-stack-fde-ml-eng-ml-researcher-devops-8835e0",
-     "url": "https://gocmeden.hellobasalt.dev/is/literal-labs-full-stack-fde-ml-eng-ml-researcher-devops-8835e0/",
-     "title": "Full Stack, FDE, ML Eng, ML Researcher, DevOps",
-     "eligibility": "eu"
-    }
-   ],
+   "eu": 0,
+   "roles": {},
+   "jobs": [],
    "first_seen": "2026-12-04",
    "last_seen": "2027-01-01"
   },
@@ -5133,7 +5042,7 @@
     }
    ],
    "first_seen": "2026-12-07",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   "David Kennedy Recruitment": {
    "name": "David Kennedy Recruitment",
@@ -5239,7 +5148,7 @@
     }
    ],
    "first_seen": "2026-12-01",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   "Elastic": {
    "name": "Elastic",
@@ -5419,7 +5328,7 @@
     }
    ],
    "first_seen": "2026-12-15",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   "HIGHSCALE": {
    "name": "HIGHSCALE",
@@ -5572,7 +5481,7 @@
     }
    ],
    "first_seen": "2026-12-22",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   "Orion Innovation": {
    "name": "Orion Innovation",
@@ -5599,7 +5508,7 @@
     }
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   "Leads Icon": {
    "name": "Leads Icon",
@@ -5626,7 +5535,7 @@
     }
    ],
    "first_seen": "2026-12-26",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   "SEARADAR": {
    "name": "SEARADAR",
@@ -5644,7 +5553,7 @@
     }
    ],
    "first_seen": "2026-12-26",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   "Model N": {
    "name": "Model N",
@@ -5671,7 +5580,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   "Everything": {
    "name": "Everything",
@@ -5712,7 +5621,7 @@
     }
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   "Mistral AI": {
    "name": "Mistral AI",
@@ -5736,7 +5645,7 @@
     }
    ],
    "first_seen": "2026-12-24",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   "Checkly": {
    "name": "Checkly",
@@ -5754,7 +5663,7 @@
     }
    ],
    "first_seen": "2026-12-01",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   "Kong": {
    "name": "Kong",
@@ -5772,7 +5681,7 @@
     }
    ],
    "first_seen": "2026-12-01",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   "Aikido Security": {
    "name": "Aikido Security",
@@ -5816,7 +5725,7 @@
     }
    ],
    "first_seen": "2026-12-01",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   "LangChain": {
    "name": "LangChain",
@@ -5834,7 +5743,7 @@
     }
    ],
    "first_seen": "2026-12-28",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   "Docplanner": {
    "name": "Docplanner",
@@ -5852,7 +5761,7 @@
     }
    ],
    "first_seen": "2026-12-30",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   "Affirm": {
    "name": "Affirm",
@@ -5879,7 +5788,7 @@
     }
    ],
    "first_seen": "2026-12-01",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   "MetalBear": {
    "name": "MetalBear",
@@ -5897,7 +5806,7 @@
     }
    ],
    "first_seen": "2027-01-01",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   "CircleCI": {
    "name": "CircleCI",
@@ -5915,7 +5824,7 @@
     }
    ],
    "first_seen": "2026-12-01",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   }
  }
 }
